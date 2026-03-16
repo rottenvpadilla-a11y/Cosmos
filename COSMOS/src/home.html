@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COSMOS</title>
+    <link rel="stylesheet" href="../dist/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body class="bg-primary">
+    <!-- header -->
+    <header class="header">
+      <div class="container">
+        <div class="header__wrapper">
+          <div class="header__logo">
+            <img src="../img/logo.png" alt="" />
+            <h3>COSMOS</h3>
+          </div>
+
+          <!-- burger -->
+          <button class="header__burger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="header__nav">
+            <ul>
+              <li><a class="active" href="/home">Home</a></li>
+              <li><a href="./mission.html">Missions</a></li>
+              <li><a href="./space_craft.html">Spacecraft</a></li>
+              <li><a href="./gallery.html">Gallery</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner -->
+    <section
+      class="banner flex items-center justify-center text-center py-20 h-[800px]"
+    >
+      <div class="container">
+        <div class="banner__wrapper flex flex-col items-center gap-5">
+          <button class="btn btn--third">
+            <img src="../img/logo.png" alt="icon" />
+            <span> Exploring the Unknown </span>
+          </button>
+          <h1
+            class="title bg-gradient-to-r from-white via-pink-300 to-pink-500 bg-clip-text text-transparent max-w-[650px]"
+          >
+            Journey Beyond the Stars
+          </h1>
+          <p class="text-secondary">
+            Discover the next generation of space exploration. From Mars
+            missions to deep space telescopes, we're pushing the boundaries of
+            human knowledge.
+          </p>
+          <div class="controls flex items-center gap-4 mt-6">
+            <button class="btn btn--primary">
+              <p>View Missions</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="btn btn--secondary">Our Fleet</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- tab -->
+    <section class="tab bg-primary py-10">
+      <div class="container">
+        <div class="tab__wrapper">
+          <div
+            class="flex flex-col md:flex-row py-6 gap-6 text-center items-center justify-center mt-10"
+          >
+            <div class="tabCard">
+              <h3 class="cardCounter">150+</h3>
+              <p>Missions Completed</p>
+            </div>
+            <div class="tabCard">
+              <h3 class="cardCounter">12</h3>
+              <p>Active Spacecraft</p>
+            </div>
+            <div class="tabCard">
+              <h3 class="cardCounter">4.2B</h3>
+              <p>Km Traveled</p>
+            </div>
+            <div class="tabCard">
+              <p class="cardCounter">28</p>
+              <p>Countries</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer
+      class="footer bg-primary text-white border-t-[2px] border-[#27272b]"
+    >
+      <div class="container">
+        <div class="footer__wrapper flex flex-col">
+          <div
+            class="top flex flex-col gap-10 py-10 md:flex-row w-full justify-between"
+          >
+            <div class="icon flex items-center justify-center">
+              <img
+                class="size-10 relative top-[4px]"
+                src="../img/logo.png"
+                alt=""
+              />
+              <h4>COSMOS</h4>
+            </div>
+
+            <ul class="flex items-center justify-center gap-5 text-secondary">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Mission</a></li>
+              <li><a href="#">Spacecraft</a></li>
+              <li><a href="#">Gallery</a></li>
+            </ul>
+
+            <div class="flex items-center justify-center gap-5">
+              <div class="social__card">
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+              <div class="social__card">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+              <div class="social__card">
+                <a href="#"><i class="fa-regular fa-camera"></i></a>
+              </div>
+              <div class="social__card">
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bottom text-center border-t-[2px] border-[#27272b] py-5">
+            <p class="text-secondary m-auto">
+              © 2026 Cosmos Space Exploration. All rights reserved.
+            </p>
+            <small class="text-[#a0a0a0]">Designed by Vince</small>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/headerNav.js"></script>
+    <script src="../js/burger.js"></script>
+  </body>
+</html>
